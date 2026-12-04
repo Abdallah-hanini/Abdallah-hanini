@@ -37,7 +37,7 @@ My focus areas:
 
 - **Etrade platform QA** (The Group Securities): end-to-end quality ownership for a live securities trading platform, covering API, database and mobile layers
 - **IQAE: Intelligent QA Automation Engineering Platform**: a multi-layer automation framework unifying API, web and mobile testing with Allure reporting and CI integration
-- **[AUTO360](https://github.com/Abdallah-hanini/my_shope)**: a web ERP for auto workshops, built in TypeScript, that I use to practise full-stack development and automation end to end
+- **[AUTO360](https://github.com/Abdallah-hanini/auto360-erp)**: a web ERP for auto workshops, built in TypeScript, that I use to practise full-stack development and automation end to end
 
 ## Certifications
 
